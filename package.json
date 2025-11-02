@@ -1,0 +1,28 @@
+{
+  "name": "aquapay-web3",
+  "version": "1.0.0",
+  "description": "Sistema de Pagos Descentralizado para el Uso de Agua - AquaPay Web3",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=frontend",
+    "build": "npm run build --workspace=frontend && npm run build --workspace=contracts",
+    "deploy": "npm run deploy --workspace=contracts",
+    "test": "npm run test --workspace=contracts",
+    "compile": "npm run compile --workspace=contracts"
+  },
+  "keywords": [
+    "web3",
+    "blockchain",
+    "water-payments",
+    "defi",
+    "scroll",
+    "stablecoins"
+  ],
+  "author": "AquaPay Team",
+  "license": "MIT"
+}
+
+
